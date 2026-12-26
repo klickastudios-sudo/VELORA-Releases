@@ -4,13 +4,15 @@
 
 A portfolio project by Klicka Studios.
 
-[Launch actual Android app in browser](https://appetize.io/app/b_xibmp7hwuubq5bzgmgcg7jes5y) | [Project overview](https://klicka-studio.montessori-m-5975.chatgpt.site/#velora)
+[Launch the browser application](https://klicka-studio.montessori-m-5975.chatgpt.site/apps/velora/index.html) | [Project overview](https://klicka-studio.montessori-m-5975.chatgpt.site/#velora)
 
-Explore the real Android beta streamed through Appetize. Select Explore demo in the app, try daily planning, habits, the focus timer and statistics. The shared free emulator allowance is limited to 30 minutes per month and 3 minutes per session.
+## Browser edition
+
+A functional web edition adapted from our original Android app, with matching visual identity and core workflows: daily tasks, habits, planning, focus timer, calendar, statistics, profile and local data storage. Try the fictional sample workspace or exit demo mode to start a separate personal workspace. The browser edition has no emulator or session time limit. Do not enter sensitive personal information in a shared browser.
 
 ## Android beta
 
-[Download VELORA v1.0-beta.3 (APK)](https://github.com/klickastudios-sudo/VELORA-Releases/releases/tag/v1.0-beta.3). Open the release and expand Assets. This is an emulator-tested development beta (Android 8+), signed with a debug certificate for evaluation; not a production or Google Play release. Only install software from sources you trust. If installation is blocked, use the browser trial.
+[Download VELORA v1.0-beta.3 (APK)](https://github.com/klickastudios-sudo/VELORA-Releases/releases/tag/v1.0-beta.3). Open the release and expand Assets. This is an emulator-tested development beta (Android 8+), signed with a debug certificate for evaluation; not a production or Google Play release. Only install software from sources you trust.
 
 ## Source code and rights
 
